@@ -17,6 +17,8 @@
 
 ---
 
+- **Website live link:**[live link](https://tonmoyislam-deventest.github.io/alarado-simple-homepage/)
+
 ## 🚀 Local Setup
 
 To run this project on your local computer, follow these simple steps:
