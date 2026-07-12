@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="icon" href="resources/favicon.ico" type="image/x-icon" sizes="96x96" />
+
+  <title>Simple Homepage - Alarado | devChallenges.io</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- By default, Tailwind’s dark variant follows the user's operating system (OS) theme. However, I wanted full manual control based on my own system's state (like local storage or user choice). To achieve this, I overrode Tailwind's default setup and created a custom variant using @custom-variant dark." -->
+
+
+  <!-- I created a custom variant named a. The condition inside the brackets tells Tailwind exactly when to activate this a: style. If the .dark class is added to the main <html> tag, a: becomes active. Alternatively, if the .dark class is added anywhere else—like the <body> tag—all the child elements inside it with the a: style will also instantly become active. -->
+  <style type="text/tailwindcss">
+    @custom-variant a (&:where(.dark, .dark *));
+  </style>
+
+</head>
+
+<body class="body-[100dvh] bg-sky-50 a:bg-slate-900 a:text-white ">
+  <!-- navabr -->
+  <nav class="px-[5%] pt-4 md:pt-2  min-w-[320px] w-[100%] ">
+    <div class="flex justify-between w-full max-w-[1350px] items-center mx-auto ">
+      <!-- logo -->
+      <div class="logo shrink-0">
+        <img src="./resources/logo-light.svg" id="logo-light" class="">
+        <img src="./resources/logo-dark.svg" id="logo-dark" class="hidden ">
+      </div>
+
+      <ul
+        class="translate-x-full opacity-0 fixed transition-[translate,opacity] md:transition-none duration-[0.5s] flex flex-col top-0 right-0 bg-white w-[40vw] md:w-[900px] h-[100vh] gap-10 py-3 items-center md:flex-row md:justify-end md:opacity-100 md:static md:translate-x-0 md:h-auto md:bg-transparent gap-5 md:gap-[2vw] md:text-[1rem] z-[1]">
+
+        <li class="relative top-[10px] left-[17vw] hover:cursor-pointer md:hidden" id="close">
+          <img src="./resources/close-button.svg">
+        </li>
+
+        <li><a href="#" target="_blank"
+            class="md:py-1 md:px-2 hover:text-blue-600 hover:underline underline-offset-4 hover:decoration-[2px]">About
+            Us </a></li>
+        <li><a href="#" target="_blank"
+            class=" md:py-1 md:px-2 hover:text-blue-600 hover:underline underline-offset-4 hover:decoration-[2px]">Product</a>
+        </li>
+        <li><a href="#" target="_blank"
+            class=" md:py-1 md:px-2 hover:text-blue-600 hover:underline underline-offset-4 hover:decoration-[2px]">Resource</a>
+        </li>
+        <li><a href="#" target="_blank"
+            class=" md:py-1 md:px-2 hover:text-blue-600 hover:underline underline-offset-4 hover:decoration-[2px]">Contact</a>
+        </li>
+
+        <!-- toggle -->
+        <li>
+          <button id="themeToggleBtn"
+            class="flex  md:flex items-center bg-[#1e1d1d] rounded-[25px] h-[25px] w-[50px] justify-between relative hover:cursor-pointer">
+            <div id="toggle-effect"
+              class="bg-white h-[23px] w-[23px] rounded-[50%] absolute right-0 transition[right] duration-[0.3s]"></div>
+            <img src="./resources/Moon_fill_light.svg" class="relative" id="moon-light">
+            <img src="./resources/Moon_fill.svg" class="relative hidden" id="moon-dark">
+            <img src="./resources/Sun_fill.svg" class="relative">
+
+          </button>
+        </li>
+      </ul>
+
+      <!-- hamburger -->
+      <button class="z-[0] hover:cursor-pointer md:hidden" id="hamburgerBtn">
+        <img src="./resources/hamburger-button.svg" class="hamburger-img">
+    </div>
+
+    </div>
+  </nav>
+
+  <!-- hero section -->
+  <section class="w-[100%] px-[5%] min-w-[320px] mt-10 md:mt-15 ">
+    <!-- hero-main -->
+    <div class=" w-full max-w-[1350px] m-auto flex flex-col-reverse justify-between gap-8 md:flex-row md:gap-5">
+      <!-- hero left -->
+      <div class="flex flex-col">
+        <h6 class="mb-[2.5vw] lg:mb-1 uppercase font-bold text-[#595d64] 2xl:text-[1vw] a:text-white">😎 Simple way
+          to communicate</h6>
+        <h1 class="text-[10vw] font-black  text-gray-700 md:text-[6vw]  md:mb-[0] 2xl:text-[5.5rem] a:text-white">
+          Actions for </h1>
+        <h1 class="text-[10vw] font-black  text-gray-700 md:text-[6vw]  md:mb-[0] 2xl:text-[5.5rem] a:text-white ">
+          Accessibility </h1>
+        <h1 class="text-[10vw] font-black  text-gray-700 md:text-[6vw]  md:mb-[0] 2xl:text-[5.5rem] a:text-white ">in
+          Design</h1>
+
+        <p class="mt-6 text-[4vw] sm:text-[3.5vw] md:text-base font-normal text-[#758aad] leading-[1.5] 2xl:text-[1vw]">
+          The fastest way to build and deploy websites with resusable components.
+        </p>
+
+        <!-- call action -->
+        <div class="my-[30px] md:mb-[15px] whitespace-nowrap">
+          <button type="button"
+            class="py-[10px] xl:py-[20px] bg-[#364a9d] text-white rounded-[10px] md:text-[14px] xl:text-2xl hover:cursor-pointer"><a
+              href="" class="px-[3vw] py-[10px]">GET STARTED</a></button>
+          <button type="button"
+            class="underline text-blue-600 ml-[6vw] md:ml-[3vw] py-[3px] underline-offset-4 xl:underline-offset-8 font-bold a:text-white"><a
+              href="" class="py-[3px] px-[5px] hover:cursor-pointer xl:text-2xl">Get live demo</a></button>
+        </div>
+        <!-- requirments -->
+        <div class="flex gap-[5px] whitespace-nowrap items-center pb-3 text-[3.5vw] md:mt-3 md:text-[1.5vw]">
+          <img src="./resources/Done_ring_round_fill.svg" class="h-[4vw] md:h-[24px]">
+          <p class="mr-[2%] md:mr-5 ">No credit card required</p>
+
+          <img src="./resources/Done_ring_round_fill.svg" class="h-[4vw] md:h-[24px]">
+          <p class="">No software to install</p>
+
+        </div>
+      </div>
+
+      <!-- hero-right -->
+      <div class="md:translate-y-[25px] object-cover">
+        <img src="./resources/hero-image-simple-homepage.png" class=" ">
+
+      </div>
+
+    </div>
+
+
+  </section>
+
+
+  <script>
+    let hamburgerImg = document.querySelector(".hamburger-img");
+    let ul = document.querySelector("ul");
+    let closeBtn = document.querySelector("#close");
+
+    if (localStorage.getItem("darkmode") === "dark") {
+      darkModeOn();
+
+    } else {
+      darkModeOff()
+
+    }
+
+    function darkModeOn() {
+      document.documentElement.classList.add('dark');
+      document.querySelector("#logo-dark").classList.remove("hidden");
+      document.querySelector("#logo-light").classList.add("hidden");
+      document.querySelector("#toggle-effect").classList.remove("right-0");
+      document.querySelector("#toggle-effect").classList.add("right-[50%]");
+      document.querySelector("#moon-dark").classList.remove("hidden");
+      document.querySelector("#moon-light").classList.add("hidden");
+      hamburgerImg.classList.add("brightness-900");
+      closeBtn.classList.add("brightness-900");
+      ul.classList.add("text-white");
+      ul.classList.remove("text-black");
+      ul.classList.remove("bg-white");
+      ul.classList.add("bg-blue-950");
+      localStorage.setItem("darkmode", "dark");
+
+    }
+
+    function darkModeOff() {
+      document.documentElement.classList.remove('dark');
+      document.querySelector("#logo-dark").classList.add("hidden");
+      document.querySelector("#logo-light").classList.remove("hidden");
+      document.querySelector("#toggle-effect").classList.add("right-0");
+      document.querySelector("#toggle-effect").classList.remove("right-[50%]");
+      document.querySelector("#moon-dark").classList.add("hidden");
+      document.querySelector("#moon-light").classList.remove("hidden");
+      hamburgerImg.classList.remove("brightness-900");
+      closeBtn.classList.remove("brightness-900");
+      ul.classList.remove("text-white");
+      ul.classList.add("text-black");
+      ul.classList.remove("bg-blue-950");
+      ul.classList.add("bg-white");
+      localStorage.removeItem("darkmode");
+
+    }
+    document.getElementById('themeToggleBtn').addEventListener('click', () => {
+      if (localStorage.getItem("darkmode") !== "dark") {
+        darkModeOn();
+
+      } else {
+        darkModeOff();
+      }
+
+    });
+
+    let hamburgerBtn = document.querySelector("#hamburgerBtn");
+    hamburgerBtn.addEventListener("click", function () {
+      ul.classList.toggle("translate-x-full");
+      ul.classList.toggle("opacity-0");
+
+    });
+
+    closeBtn.addEventListener("click", function () {
+      ul.classList.toggle("translate-x-full");
+      ul.classList.toggle("opacity-0");
+
+    });
+
+  </script>
+</body>
+
+</html>
