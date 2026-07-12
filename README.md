@@ -46,6 +46,6 @@ I built this project mainly to practice my responsive design skills and learn ho
 
 ## 👤 Contact
 
-- **GitHub:**[github](tonmoyislam-deventest)
-- **LinkedIn:**[LinkedIn](www.linkedin.com/in/tonmoy-islam12)
+- **GitHub:**[github](https://github.com/tonmoyislam-deventest)
+- **LinkedIn:**[LinkedIn](https://www.linkedin.com/in/tonmoy-islam12/)
 
